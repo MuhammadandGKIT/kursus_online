@@ -20,5 +20,4 @@ Route::post('/webhook/qontak', [QontakController::class, 'receive']);
 
 
 
-Route::post('/webhook', [WebhookController::class, 'handle']);
 
