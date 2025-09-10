@@ -20,7 +20,11 @@ class DatabaseSeeder extends Seeder
 
         // Memanggil seeder untuk shipments
         $this->call([
-            ShipmentsTableSeeder::class,
+            AdminUserSeeder::class,
+          
+            LanguageSeeder::class,
+            TopicSeeder::class,
+            CourseSeeder::class,
         ]);
     }
 }
